@@ -2,9 +2,6 @@
  
  🚀 **Featured Project: Telecom Customer Usage Analytics Dashboard**
  
-**Live App:**https://denis0242-telecom-analysis-app-odjz0z.streamlit.app
-
-**GitHub:**[Telecom-User-Behavior-Analytics](https://github.com/Denis0242/Telecom_Analysis)
 
 ---
 
@@ -109,5 +106,5 @@ Telecom_Analysis/
 
 ## 📌 Author
 
-**Denis Agyapong**  
+**Rishabh kumar**  
 
